@@ -1,0 +1,6 @@
+label,precision,recall,f1-score,support
+Word-A,1.0,1.0,1.0,12.0
+Word-B,1.0,1.0,1.0,12.0
+Word-C,1.0,1.0,1.0,12.0
+macro avg,1.0,1.0,1.0,36.0
+weighted avg,1.0,1.0,1.0,36.0
